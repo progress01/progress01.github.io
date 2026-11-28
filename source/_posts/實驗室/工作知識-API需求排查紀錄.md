@@ -4,7 +4,7 @@ date: 2026-09-03 23:44:45
 updated: 2026-09-17 15:23:00
 surfaces: [profile, memory]
 permalink: /work/api-requirement-troubleshooting/
-categories: [工作知識]
+categories: [學習紀錄]
 tags: ["問題排查"]
 cover: /images/work-knowledge-card.svg
 work_knowledge: true

@@ -211,6 +211,43 @@ function buttonDocument(buttons) {
     }
   });
   vm.runInContext(source, context);
+
+  const counts = {
+    '2020-11-03': 2,
+    '2020-12-17': 1,
+    '2021-02-01': 1,
+    '2022-02-01': 4,
+    '2023-02-01': 2,
+    '2024-02-01': 2,
+    '2025-02-01': 2,
+    '2026-02-01': 10,
+    '2026-02-02': 1
+  };
+  const colorChart = echarts.init(null, null, { renderer: 'svg', ssr: true, width: 1000, height: 250 });
+  try {
+    let singlePostColor;
+    for (let year = 2026; year >= 2020; year -= 1) {
+      const yearCounts = { ...counts, [`${year}-06-01`]: 1 };
+      context.Calendar.init('calendar', { data: yearCounts, year: String(year) });
+      assert.strictEqual(option.visualMap.max, 10, 'year switching must retain the same scale as 2026');
+      assert.ok(option.series[0].data.every(([date]) => date.startsWith(`${year}-`)),
+        'the shared scale must not include other years in the visible calendar');
+      colorChart.setOption(option, true);
+      const index = option.series[0].data.findIndex(([date]) => date === `${year}-06-01`);
+      const color = colorChart.getVisual({ seriesIndex: 0, dataIndex: index }, 'color');
+      assert.ok(color, 'ECharts must assign a color to single-post days');
+      if (singlePostColor === undefined) singlePostColor = color;
+      assert.strictEqual(color, singlePostColor, 'one post must have the same color in every year');
+    }
+  } finally {
+    colorChart.dispose();
+  }
+
+  context.Calendar.init('calendar', { data: {}, year: '2020' });
+  assert.strictEqual(option.visualMap.max, 1, 'empty data must retain a valid scale');
+  context.Calendar.init('calendar', { data: { '2021-02-01': 1 }, year: '2021' });
+  assert.strictEqual(option.visualMap.max, 1, 'single-post data must retain a valid scale');
+
   context.Calendar.init('calendar', {
     data: { '2026-09-04': 5 },
     year: '2026',
@@ -230,6 +267,7 @@ function buttonDocument(buttons) {
     tooltipUnit: '個當日新增題目'
   });
   assert.strictEqual(option.visualMap.type, 'piecewise');
+  assert.strictEqual(option.visualMap.max, 4, 'explicit scales must override the shared default');
   assert.strictEqual(option.calendar.top, 55);
   assert.deepStrictEqual(Array.from(option.visualMap.pieces).at(-1), { min: 4, label: '4+' });
   assert.strictEqual(option.tooltip.formatter({ data: ['2026-09-04', 5] }), '2026-09-04: 5 個當日新增題目');

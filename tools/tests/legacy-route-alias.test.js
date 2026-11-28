@@ -122,3 +122,26 @@ test('historical published article and page routes resolve through encoded stati
     assert.equal(schema.url, encodedCurrentUrl, `${currentRoute} schema should use the encoded canonical URL`);
   }
 });
+
+test('retired learning categories lead to the merged collection without becoming articles', () => {
+  const target = '/categories/學習紀錄/';
+  const files = new Set(['categories/學習紀錄/index.html']);
+  for (const category of ['工作知識', '觀念與實驗']) {
+    const route = `/categories/${category}/`;
+    const file = routeFile(route).replace(/\\/g, '/');
+    const raw = fs.readFileSync(path.resolve(__dirname, '../../source', file), 'utf8');
+    const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+    assert.ok(match);
+    const metadata = yaml.load(match[1]);
+    assert.equal(metadata.layout, false);
+    assert.equal(metadata.permalink, route);
+    assert.equal(metadata.sitemap, false);
+    assert.deepEqual(checkDocument(match[2], file, { origin, files, checkStructuredData: true }).errors, []);
+    assert.ok(checkDocument(match[2].replace(`url=${target}`, 'url=/categories/wrong/'), file,
+      { origin, files, checkStructuredData: true }).errors.some(error => error.includes('meta refresh')));
+    const generated = fs.readFileSync(path.resolve(__dirname, '../../public', file), 'utf8');
+    assert.deepEqual(checkDocument(generated, file, { origin, files, checkStructuredData: true }).errors, []);
+    assert.doesNotMatch(fs.readFileSync(path.resolve(__dirname, '../../public/sitemap.xml'), 'utf8'),
+      new RegExp(new URL(route, origin).href));
+  }
+});

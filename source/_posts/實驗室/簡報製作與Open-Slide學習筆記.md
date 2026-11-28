@@ -3,7 +3,7 @@ title: 簡報製作與 open-slide 2.0｜從內容、結構到上台報告的學�
 date: 2026-09-07 12:00:00
 updated: 2026-09-17 15:28:00
 permalink: /learning/presentation-workflow-open-slide/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["學習規劃","簡報"]
 longform: true
 learning: true

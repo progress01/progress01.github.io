@@ -65,7 +65,7 @@ surfaces: [memory]
 title: 整理一次工作中的問題拆解
 date: 2026-09-27 10:00:00
 tags: []
-categories: [工作知識]
+categories: [學習紀錄]
 surfaces: [profile]
 ```
 
@@ -75,7 +75,7 @@ surfaces: [profile]
 title: 從地方記憶整理一種觀察方法
 date: 2026-09-27 10:00:00
 tags: []
-categories: [觀念與實驗]
+categories: [學習紀錄]
 surfaces: [profile, memory]
 thinking_status: exploring
 thinking_updated: 2026-09-27

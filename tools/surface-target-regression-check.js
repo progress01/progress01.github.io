@@ -34,7 +34,7 @@ const FIXED = Object.freeze({
     source: 'source/_posts/實驗室/工作知識-從實際抽象功能一-先從真實工作問出系統該做什麼.md',
     url: '/work/from-real-work-to-features/',
     surfaces: ['profile', 'memory'],
-    category: '工作知識',
+    category: '學習紀錄',
     date: '2026-09-17',
     updated: '2026-09-17',
     phrase: '真實工作情境'

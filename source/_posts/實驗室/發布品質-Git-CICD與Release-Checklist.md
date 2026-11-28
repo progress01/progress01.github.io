@@ -3,8 +3,8 @@ title: 發布品質｜Git、CI/CD 與 Release Checklist｜學習筆記
 date: 2026-09-04 12:00:00
 updated: 2026-09-17 15:05:00
 permalink: /learning/release-quality-git-ci-cd-checklist/
-categories: [觀念與實驗]
-tags: ["方法整理","CI/CD"]
+categories: [學習紀錄]
+tags: ["學習規劃","CI/CD"]
 longform: true
 learning: true
 ---

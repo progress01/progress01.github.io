@@ -63,8 +63,23 @@ test('learning 文章輸出 feature card 並隱藏重複正文摘要', () => {
     excerpt: '學習摘要'
   });
   assert.match(output, /post-feature-card/);
+  assert.match(output, /LEARNING \/ 學習紀錄/);
   assert.equal((output.match(/學習摘要/g) || []).length, 1);
   assert.match(output, /STATUS: 持續更新/);
   const stuck = renderPost({ source: 'source/_posts/實驗室/學習筆記.md', learning: true }, { stateLabel: '卡住' });
   assert.match(stuck, /STATUS: 卡住/, '草稿夾裡的文章用草稿夾狀態');
+});
+
+test('work cards use the merged learning label while keeping their existing presentation', () => {
+  const output = renderPost({
+    source: 'source/_posts/實驗室/工作知識-test.md',
+    work_knowledge: true,
+    work_note: '工作中的學習',
+    tags: tags(['思考隨筆'])
+  });
+  assert.match(output, /LEARNING \/ 學習紀錄/);
+  assert.match(output, /post-feature-card-work/);
+  assert.match(output, /思考隨筆/);
+  assert.match(output, /工作中的學習/);
+  assert.doesNotMatch(output, /WORK \/ 工作知識|LAB \/ 學習筆記/);
 });

@@ -96,6 +96,12 @@
   icon: fa fa-heart
   url: /tags/生活回顧/
   description: 回顧生活、工作階段、人際經驗或旅行後的觀察。
+- name: 思考隨筆
+  code: REFLECTIVE_ESSAY
+  group: property
+  icon: fa fa-pencil
+  url: /tags/思考隨筆/
+  description: 從個人經驗、困惑與討論出發，留下理解和觀點逐漸改變的過程。
 - name: 站務規劃
   code: SITE_PLANNING
   group: property

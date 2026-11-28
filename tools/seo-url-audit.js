@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const cheerio = require('cheerio');
 const yaml = require('js-yaml');
+const { LEGACY_ROUTE_ALIASES } = require('./site-check');
 
 const FIXED_SAMPLES = Object.freeze([
   { id: 'profile-work', route: '/work/from-real-work-to-features/', surfaces: ['profile', 'memory'] },
@@ -109,6 +110,7 @@ function checkSitemap(root, origin, articleRoutes, htmlByRoute, errors) {
     if (seen.has(route)) errors.push({ code: 'sitemap_duplicate_loc', path: 'sitemap.xml' });
     seen.add(route);
     routes.add(route);
+    if (LEGACY_ROUTE_ALIASES.has(route)) errors.push({ code: 'sitemap_legacy_alias_included', path: route });
     if (DATA_ENDPOINT.test(route)) errors.push({ code: 'sitemap_data_endpoint_included', path: 'sitemap.xml' });
     if (articleRoutes.has(route) && articleRoutes.get(route).length !== 1) errors.push({ code: 'sitemap_article_route_duplicate_output', path: 'sitemap.xml' });
     if (!htmlByRoute.has(route)) errors.push({ code: 'sitemap_output_missing', path: 'sitemap.xml' });
@@ -116,7 +118,7 @@ function checkSitemap(root, origin, articleRoutes, htmlByRoute, errors) {
   }
   const required = new Set([...CORE_ROUTES]);
   for (const [route, entry] of htmlByRoute) {
-    if (entry.isArticle) continue;
+    if (entry.isArticle || LEGACY_ROUTE_ALIASES.has(route)) continue;
     if (route === '/categories/' || route === '/tags/'
         || /^\/(?:categories|tags)\/[^/]+\/$/.test(route)
         || (route === '/profile/articles/' && entry.schemaType === 'CollectionPage')) required.add(route);

@@ -90,7 +90,7 @@ function validateSearchSurface({ root, pages, index, sources = {} } = {}) {
   const articleByPath = new Map(articles.map(record => [new URL(record.url, 'https://example.test').pathname, record]));
   if (!pages) {
     const generated = generatedArticlePaths(root);
-    const indexed = new Set(articleByPath.keys());
+    const indexed = new Set([...articleByPath.keys()].map(route => decodeURIComponent(route)));
     if (generated.size !== indexed.size || [...generated].some(route => !indexed.has(route))) {
       errors.push(diagnostic('search_surface_article_dataset_incomplete', 'navigation-index.json'));
     }

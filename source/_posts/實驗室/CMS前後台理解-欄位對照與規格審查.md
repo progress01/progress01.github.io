@@ -3,7 +3,7 @@ title: CMS 前後台理解｜前後台欄位對照與規格審查｜學習筆記
 date: 2026-08-29 12:00:00
 updated: 2026-08-29 22:09:03
 permalink: /learning/cms-content-modeling-field-review/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["觀念釐清"]
 longform: true
 learning: true

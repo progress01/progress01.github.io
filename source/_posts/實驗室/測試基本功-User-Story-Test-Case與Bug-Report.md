@@ -3,8 +3,8 @@ title: 測試基本功｜User Story、Test Case 與 Bug Report｜學習筆記
 date: 2026-09-04 12:00:00
 updated: 2026-09-17 15:02:00
 permalink: /learning/software-testing-basics-test-case-bug-report/
-categories: [觀念與實驗]
-tags: ["方法整理","測試案例"]
+categories: [學習紀錄]
+tags: ["學習規劃","測試案例"]
 longform: true
 learning: true
 ---

@@ -90,10 +90,8 @@
       <div class="post-feature-card{% if post.work_knowledge %} post-feature-card-work{% else %} post-feature-card-reading{% endif %}">
         <div class="post-feature-copy">
           <div class="post-feature-label">
-            {%- if post.work_knowledge %}
-              WORK / 工作知識
-            {%- elif post.learning %}
-              LAB / 學習筆記
+            {%- if post.work_knowledge or post.learning %}
+              LEARNING / 學習紀錄
             {%- elif post.source and post.source.indexOf('隨筆') !== -1 %}
               DAILY / 生活紀錄
             {% else %}

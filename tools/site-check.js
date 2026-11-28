@@ -4,6 +4,8 @@ const cheerio = require('cheerio');
 const yaml = require('js-yaml');
 
 const LEGACY_ROUTE_ALIASES = new Map([
+  ['/categories/工作知識/', '/categories/學習紀錄/'],
+  ['/categories/觀念與實驗/', '/categories/學習紀錄/'],
   ['/watch/reply-1988-writing-plan/', '/watch/reply-1988-30-questions/'],
   ['/2026/05/21/歌曲推薦/歌曲推薦-動不動就說愛我/', '/2026/05/20/歌曲推薦/歌曲推薦-動不動就說愛我/'],
   ['/2026/05/22/歌曲推薦/歌曲推薦-理想/', '/2026/05/21/歌曲推薦/歌曲推薦-理想/'],
@@ -281,7 +283,7 @@ function run(outputOverride) {
   }
 }
 
-module.exports = { checkUrl, checkDocument };
+module.exports = { checkUrl, checkDocument, LEGACY_ROUTE_ALIASES };
 if (require.main === module) {
   const args = process.argv.slice(2);
   const rootIndex = args.indexOf('--root');

@@ -65,3 +65,26 @@ test('rejects publication-time drift between the index and generated article', (
   const result = check(htmlPages);
   assert.ok(result.errors.some(error => error.code === 'search_surface_article_publication_time_mismatch'));
 });
+
+test('compares encoded Chinese search URLs with decoded generated paths and still detects extra articles', t => {
+  const fs = require('node:fs');
+  const os = require('node:os');
+  const path = require('node:path');
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'search-unicode-path-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const write = (file, content) => {
+    const target = path.join(root, file);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, content);
+  };
+  const route = '/學習/中文 與空白/';
+  const unicodeArticle = { ...article, id: `article:${route}`, url: encodeURI(route) };
+  const htmlPages = pages();
+  delete htmlPages['dual/index.html'];
+  for (const [file, html] of Object.entries(htmlPages)) write(file, html);
+  write('學習/中文 與空白/index.html', page(true));
+  const unicodeIndex = { schemaVersion: 1, records: [unicodeArticle, sharedA, sharedB] };
+  assert.deepEqual(validateSearchSurface({ root, index: unicodeIndex }).errors, []);
+  write('extra/index.html', page(true));
+  assert.ok(validateSearchSurface({ root, index: unicodeIndex }).errors.some(error => error.code === 'search_surface_article_dataset_incomplete'));
+});

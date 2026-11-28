@@ -3,7 +3,7 @@ title: Web 自動化測試｜Python、Pytest 與 Playwright｜學習筆記
 date: 2026-09-04 12:00:00
 updated: 2026-09-17 15:08:00
 permalink: /learning/web-automation-python-pytest-playwright/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["學習規劃","Web 自動化"]
 longform: true
 learning: true

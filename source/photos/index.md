@@ -23,6 +23,48 @@ comments: false
   </header>
   <div class="ig-grid" data-photo-wall-grid="music" aria-labelledby="photo-wall-music-title">
   <div class="ig-card">
+    <a href="https://open.spotify.com/track/0bQSWXtpau3VkNI1ZcXTQA?si=7d645977f9bc4d01" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_太陽與地球.webp" alt="盧廣仲 - 太陽與地球 - Heartbreak fast 傷心早餐店">
+    </a>
+  </div>
+
+  <div class="ig-card">
+    <a href="https://open.spotify.com/track/0KjswKgBYLO65T674Hvldc?si=d64ddf8c75984592" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_一個男人.webp" alt="金鐘國 - 一個男人（한 남자） - Evolution">
+    </a>
+  </div>
+
+  <div class="ig-card" data-title="Angel">
+    <a href="https://open.spotify.com/track/3xZMPZQYETEn4hjor3TR1A?si=f3dbfb4bd6154c09" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_Angel_Sarah McLachlan.webp" alt="Sarah McLachlan - Angel - Surfacing">
+    </a>
+  </div>
+
+  <div class="ig-card">
+    <a href="https://open.spotify.com/track/1tXtK3fMynW94eM2IQ4a5R?si=570bea40e7814b06" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_바람이 불어오는 곳（風吹來的地方）.webp" alt="金光石 - 바람이 불어오는 곳（風吹來的地方） - 김광석 네번째（金光石 第四輯）">
+    </a>
+  </div>
+
+  <div class="ig-card">
+    <a href="https://open.spotify.com/track/6zJ3yMfQXJ8pYrjNl52vzy?si=bfa2b7fcc9ca40ad" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_また君に恋してる（再次戀上你）.webp" alt="坂本冬美 - また君に恋してる（再次戀上你） - Love Songs 〜また君に恋してる〜">
+    </a>
+  </div>
+
+  <div class="ig-card">
+    <a href="https://open.spotify.com/track/5g0IODsL7hiPxExwKNjIPo?si=07208440f918411a" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_容易受傷的女人.webp" alt="王菲 - 容易受傷的女人 - Coming Home">
+    </a>
+  </div>
+
+  <div class="ig-card">
+    <a href="https://open.spotify.com/track/58lUqo0C6fVraE6vwR1GzJ?si=480a14ea182543b3" target="_blank">
+      <img loading="lazy" decoding="async" src="/images/song_寂寞的戀人啊.webp" alt="莫文蔚 - 寂寞的戀人啊 - 十二樓的莫文蔚">
+    </a>
+  </div>
+
+  <div class="ig-card">
     <a href="https://open.spotify.com/track/7i6mxesucjND8y8Uq2pgiV?si=7359868fdc4b4b07" target="_blank">
       <img loading="lazy" decoding="async" src="/images/song_Amazing Grace.webp" alt="Hayley Westenra - Amazing Grace - Pure">
     </a>

@@ -1,9 +1,9 @@
 ---
-title: 工作知識｜從實際抽象功能系列 07｜先補 PM／SA 的基本語言
+title: "先補 PM／SA 的基本語言"
 date: 2026-09-17 12:00:00
 updated: 2026-09-17 15:18:00
 permalink: /work/pm-sa-foundation-map/
-categories: [工作知識]
+categories: [學習紀錄]
 tags: ["學習規劃", "觀念釐清"]
 series: 從實際抽象功能
 cover: /images/work-knowledge-card.svg
@@ -92,3 +92,4 @@ longform: true
 ## 更新紀錄
 
 - **2026-09-17**：建立系列第七篇文章，整理 PM／SA 基礎詞彙與學習前置關係。
+- 2026-11-26：原標題：工作知識｜從實際抽象功能系列 07｜先補 PM／SA 的基本語言

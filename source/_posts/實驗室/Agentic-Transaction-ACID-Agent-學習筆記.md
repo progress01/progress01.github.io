@@ -3,7 +3,7 @@ title: Agentic Transaction｜Towards ACID-Compliant Agent Systems｜學習筆記
 date: 2026-08-29 12:00:00
 updated: '2026-09-17T14:45:05+08:00'
 permalink: /learning/agentic-transaction-acid-agent/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["研究筆記","AI Agent"]
 longform: true
 learning: true

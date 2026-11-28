@@ -2,7 +2,7 @@
 title: 從歌詞看 if 的三種時態：可能、假想與已經錯過的過去
 date: 2026-10-06
 permalink: /learning/if-three-tenses-in-song-lyrics/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["觀念釐清"]
 surfaces: [memory]
 learning: true

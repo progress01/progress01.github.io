@@ -8,9 +8,9 @@ const assert = require('node:assert/strict');
 const { validateArchiveCategoryCompat, normalizeRoute } = require('../archive-category-compat-output-check');
 
 const samples = [
-  { url: '/work/from-real-work-to-features/', title: 'Profile sample', surfaces: ['profile', 'memory'], category: '工作知識' },
+  { url: '/work/from-real-work-to-features/', title: 'Profile sample', surfaces: ['profile', 'memory'], category: '學習紀錄' },
   { url: '/2026/09/01/歌曲推薦/歌曲推薦-sailing back to you/', title: 'Song sample', surfaces: ['memory'], category: '音樂' },
-  { url: '/work/flow-friendly-work-system/', title: 'Dual sample', surfaces: ['profile', 'memory'], category: '工作知識' },
+  { url: '/work/flow-friendly-work-system/', title: 'Dual sample', surfaces: ['profile', 'memory'], category: '學習紀錄' },
   { url: '/2026/01/25/部落格改版規劃/', title: 'Site sample', surfaces: ['memory'], category: '站務' }
 ];
 

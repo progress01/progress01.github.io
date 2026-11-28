@@ -1,5 +1,5 @@
 ---
-categories: [觀念與實驗]
+categories: [學習紀錄]
 title: "討論GEO篇一"
 date: 2026-04-06 17:00:00
 updated: '2026-09-17T15:43:52+08:00'

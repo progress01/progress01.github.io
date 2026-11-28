@@ -2,7 +2,7 @@
 title: 歌詞裡的 go on：延續的是你，也是我的心
 date: 2026-10-10
 permalink: /learning/go-on-grammar-in-song-lyrics/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["觀念釐清"]
 surfaces: [memory]
 learning: true

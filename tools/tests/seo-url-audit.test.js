@@ -61,6 +61,24 @@ test('uses the configured Hexo site origin as the default audit origin', () => {
   assert.equal(configuredOrigin(path.resolve(__dirname, '../..')), 'https://progress01.github.io');
 });
 
+test('requires the merged category in sitemap and excludes registered legacy category aliases', t => {
+  const root = fixture();
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const target = '/categories/學習紀錄/';
+  const aliases = ['/categories/工作知識/', '/categories/觀念與實驗/'];
+  put(root, routeFile(target), pageHtml(target, 'CollectionPage'));
+  for (const route of aliases) {
+    put(root, routeFile(route), `<html><head><link rel="canonical" href="${canonical(target)}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">學習紀錄</a></body></html>`);
+  }
+  const routes = ['/', '/profile/', '/profile/articles/', '/memory/', ...articles.map(item => item.url)];
+  put(root, 'sitemap.xml', sitemap([...routes, target]));
+  assert.deepEqual(run(root).errors, []);
+  put(root, 'sitemap.xml', sitemap(routes));
+  assert.ok(run(root).errors.some(error => error.code === 'sitemap_required_route_missing' && error.path === target));
+  put(root, 'sitemap.xml', sitemap([...routes, target, aliases[0]]));
+  assert.ok(run(root).errors.some(error => error.code === 'sitemap_legacy_alias_included'));
+});
+
 test('accepts unique A and dual article routes, including Unicode and a unique dual entrance', t => {
   const root = fixture();
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));

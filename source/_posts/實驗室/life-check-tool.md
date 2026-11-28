@@ -1,5 +1,5 @@
 ---
-categories: [觀念與實驗]
+categories: [學習紀錄]
 title: 混亂日常的一個「存檔點」工具設計
 date: 2026-02-02 12:00:00
 longform: true

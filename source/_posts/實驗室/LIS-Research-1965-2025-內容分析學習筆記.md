@@ -3,7 +3,7 @@ title: LIS Research 1965–2025｜圖書資訊學研究的主題與方法演變�
 date: 2026-08-31 12:00:00
 updated: 2026-08-31 12:00:00
 permalink: /learning/lis-research-1965-2025-content-analysis/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["研究筆記","內容分析"]
 longform: true
 learning: true

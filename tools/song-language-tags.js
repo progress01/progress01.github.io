@@ -33,7 +33,8 @@ const SONG_LANGUAGE_GROUPS = {
     '歌曲推薦-鴨子.md', '歌曲推薦-頌海.md', '歌曲推薦-放我的真心在你的手心.md', '歌曲推薦-走過咖啡屋.md',
     '歌曲推薦-素顏.md', '歌曲推薦-我是一隻魚.md', '歌曲推薦-從沒來停過.md', '歌曲推薦-逝.md',
     '歌曲推薦-愛情的故事.md', '歌曲推薦-淚橋.md', '歌曲推薦-傳奇.md', '歌曲推薦-少年維持著煩惱.md',
-    '歌曲推薦-一天到晚游泳的魚.md', '歌曲推薦-生活不止眼前的苟且.md', '歌曲推薦-愛我.md', '歌曲推薦-分手的話.md'
+    '歌曲推薦-一天到晚游泳的魚.md', '歌曲推薦-生活不止眼前的苟且.md', '歌曲推薦-愛我.md', '歌曲推薦-分手的話.md',
+    '歌曲推薦-寂寞的戀人啊.md', '歌曲推薦-太陽與地球.md'
   ],
   英語: [
     '歌曲推薦-Better-Man.md', '歌曲推薦-Free-Loop.md', '歌曲推薦-From-The-Start.md',
@@ -46,13 +47,15 @@ const SONG_LANGUAGE_GROUPS = {
     '歌曲推薦-Way-back-into-love.md', '歌曲推薦-When-you-say-nothing-at-all.md',
     '歌曲推薦-Wonderful-tonight.md', '歌曲推薦-You-are-not-alone.md', '歌曲推薦-World-Spins-Madly-On.md',
     '歌曲推薦-Fields-Of-Gold.md', '歌曲推薦-Where-Have-All-the-Flowers-Gone.md', '歌曲推薦-One-Day.md', '歌曲推薦-Rain.md',
-    '歌曲推薦-Stuck-on-You.md', '歌曲推薦-Tears-in-Heaven.md', '歌曲推薦-How-Do-I-Live.md', '歌曲推薦-Amazing-Grace.md'
+    '歌曲推薦-Stuck-on-You.md', '歌曲推薦-Tears-in-Heaven.md', '歌曲推薦-How-Do-I-Live.md', '歌曲推薦-Amazing-Grace.md',
+    '歌曲推薦-Angel-Sarah-McLachlan.md'
   ],
   日語: [
     '歌曲推薦-free-magic.md', '歌曲推薦-Secret-of-my-heart.md', '歌曲推薦-tears.md',
     '歌曲推薦-それぞれに.md', '歌曲推薦-プラスティック・ラブ.md', '歌曲推薦-22才の別れ.md',
     '歌曲推薦-君はロックを聴かない.md', '歌曲推薦-然らば.md', '歌曲推薦-花.md', '歌曲推薦-小さな恋のうた.md',
-    '歌曲推薦-島唄.md', '歌曲推薦-とんぼ.md', '歌曲推薦-真夏の通り雨.md', '歌曲推薦-島人ぬ宝.md'
+    '歌曲推薦-島唄.md', '歌曲推薦-とんぼ.md', '歌曲推薦-真夏の通り雨.md', '歌曲推薦-島人ぬ宝.md',
+    '歌曲推薦-また君に恋してる（再次戀上你）.md'
   ],
   韓語: [
     '歌曲推薦-All-for-you.md', '歌曲推薦-Candy.md', '歌曲推薦-Don-t-You-Worry.md',
@@ -61,11 +64,11 @@ const SONG_LANGUAGE_GROUPS = {
     '歌曲推薦-舊愛.md', '歌曲推薦-시청-앞-지하철-역에서.md',
     '歌曲推薦-아로하.md', '歌曲推薦-잊어야 한다는 마음으로（忘記他這件事）.md',
     '歌曲推薦-스토커（Stalker）.md', '歌曲推薦-칵테일 사랑.md', '歌曲推薦-Boast.md', '歌曲推薦-바람이 분다.md',
-    '歌曲推薦-Sudden-Shower.md'
+    '歌曲推薦-Sudden-Shower.md', '歌曲推薦-바람이-불어오는-곳（風吹來的地方）.md', '歌曲推薦-一個男人.md'
   ],
   粵語: [
     '歌曲推薦-千千闋歌.md', '歌曲推薦-小風波.md', '歌曲推薦-好心分手.md', '歌曲推薦-沈默是金.md',
-    '歌曲推薦-夕陽之歌.md', '歌曲推薦-奇洛李維斯回信.md'
+    '歌曲推薦-夕陽之歌.md', '歌曲推薦-奇洛李維斯回信.md', '歌曲推薦-容易受傷的女人.md'
   ],
   台語: [
     '歌曲推薦-I-love-you無望.md', '歌曲推薦-再會啦心愛的無緣的人.md',

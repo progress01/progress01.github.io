@@ -3,7 +3,7 @@ title: Gemini Notebook Agent｜從資料庫到可交付文件的工作流｜學�
 date: 2026-08-31 12:00:00
 updated: 2026-08-31 12:00:00
 permalink: /learning/gemini-notebook-agent-office-workflow/
-categories: [觀念與實驗]
+categories: [學習紀錄]
 tags: ["研究筆記","AI Agent"]
 longform: true
 learning: true
